@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant — Contact Us</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/contact.css" />
+</head>
+
+<body>
+    <!-- WhatsApp Chat Button -->
+     <a href="https://wa.me/201112223333" class="whatsapp-btn" target="_blank">
+    <svg width="34" height="34" viewBox="0 0 32 32" fill="white">
+        <path d="M16.027 3C9.397 3 4 8.397 4 15.027c0 2.653.872 5.115 2.347 7.1L4 29l7.168-2.308A12.9 12.9 0 0 0 16.027 27C22.657 27 28 21.603 28 14.973 28 8.397 22.657 3 16.027 3zm0 21.818c-1.939 0-3.78-.52-5.397-1.507l-.387-.23-4.227 1.36 1.373-4.09-.252-.42A10.035 10.035 0 0 1 5.91 15.03c0-5.586 4.53-10.118 10.118-10.118 5.586 0 10.118 4.53 10.118 10.118 0 5.586-4.53 10.118-10.118 10.118zm5.515-7.042c-.3-.15-1.767-.867-2.04-.96-.273-.093-.472-.15-.672.15-.2.3-.773.96-.946 1.16-.173.2-.347.223-.647.074-.3-.15-1.264-.467-2.406-1.49-.89-.794-1.49-1.774-1.664-2.074-.173-.3-.018-.463.13-.612.134-.133.3-.347.447-.52.147-.174.2-.3.3-.5.1-.2.05-.374-.025-.524-.074-.15-.672-1.613-.92-2.207-.242-.58-.487-.5-.672-.5h-.573c-.2 0-.524.075-.797.374-.273.3-1.045 1.02-1.045 2.487 0 1.467 1.07 2.88 1.22 3.08.15.2 2.107 3.234 5.104 4.54.714.308 1.27.49 1.704.63.716.227 1.368.195 1.883.118.575-.086 1.767-.722 2.017-1.42.247-.697.247-1.293.173-1.42-.075-.127-.273-.2-.573-.35z"></path>
+    </svg>
+</a>
+
+
+
+
+
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">RESTO</div>
+
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>Have a question or want to make a reservation? We’re here to help!</p>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section">
+        <div class="container contact-grid">
+
+            <!-- Left Info -->
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                <p>Feel free to reach us anytime. We respond within 24 hours.</p>
+
+                <div class="info-box">
+                    <h3>📍 Address</h3>
+                    <p>123 Food Street, Cairo, Egypt</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>📞 Phone</h3>
+                    <p>+20 111 222 3333</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>📧 Email</h3>
+                    <p>contact@resto.com</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>🕒 Opening Hours</h3>
+                    <p>Sat – Thu: 10:00 AM – 11:00 PM</p>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h2>Send a Message</h2>
+
+                <form id="contactForm">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <input type="text" id="phone" placeholder="Phone Number" required>
+                    <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+
+                <p id="formMessage" class="success-message"></p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== MAP SECTION ===== -->
+    <section class="map-section">
+        <iframe 
+            src="https://maps.google.com/maps?q=cairo&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen="" loading="lazy">
+        </iframe>
+    </section>
+    <!-- ===== RESERVATION SECTION ===== -->
+<section class="reservation-section" id="reserve">
+    <div class="container">
+        <h2 class="res-title">Table Reservation</h2>
+
+        <form id="reserveForm" class="reserve-form">
+            <input type="text" id="rname" placeholder="Full Name" required />
+            <input type="email" id="remail" placeholder="Email Address" required />
+            <input type="text" id="rphone" placeholder="Phone Number" required />
+            <input type="number" id="rpeople" placeholder="Number of People" required />
+            <input type="date" id="rdate" required />
+            <input type="time" id="rtime" required />
+            <button type="submit">Reserve Table</button>
+        </form>
+
+        <p id="reserveMessage" class="success-message"></p>
+    </div>
+</section>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>© 2025 RESTO Restaurant. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/contact.js"></script>
+</body>
+</html>

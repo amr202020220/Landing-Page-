@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu</title>
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+<a href="index.html" class="back-btn">← Back</a>
+
+<!-- HEADER -->
+<header class="menu-header">
+    <h1 class="reveal">Our Exquisite Menu</h1>
+    <p class="reveal">Taste the finest selection made with love and passion.</p>
+
+    <!-- Search -->
+    <div class="search-bar reveal">
+        <input type="text" id="searchInput" placeholder="Search for a dish...">
+    </div>
+</header>
+
+<!-- FILTER BUTTONS -->
+<section class="menu-filter reveal">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="starter">Starters</button>
+    <button class="filter-btn" data-filter="main">Main Dishes</button>
+    <button class="filter-btn" data-filter="dessert">Desserts</button>
+    <button class="filter-btn" data-filter="drink">Drinks</button>
+</section>
+
+<!-- TODAY'S SPECIAL -->
+<section class="special-section reveal">
+    <h2>Today’s Special</h2>
+    <div class="special-card">
+        <img src="imge/deshes/Grilled Steak.jpeg" alt="Today Special">
+        <div class="special-info">
+            <h3>Signature Grilled Steak</h3>
+            <p>Juicy steak with roasted vegetables and garlic butter.</p>
+            <span class="price">$24.90</span>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED SLIDER -->
+<section class="slider-section reveal">
+    <h2>Featured Dishes</h2>
+    <div class="slider-wrapper">
+    <div class="slider">
+        <div class="slide">
+            <img src="imge/deshes/-Chicken Alfredo.jpeg" alt="Chicken Alfredo">
+        </div>
+        <div class="slide">
+            <img src="imge/deshes/Chocolate Lava Cake.jpeg" alt="Chocolate Lava Cake">
+        </div>
+        <div class="slide">
+            <img src="imge/deshes/Fresh Lemonade.jpeg" alt="Fresh Lemonade">
+        </div>
+    </div> <!-- نهاية slider -->
+</div> <!-- نهاية slider-wrapper -->
+</section>
+
+<!-- MENU ITEMS -->
+<section class="menu-grid">
+
+    <!-- STARTER -->
+    <div class="menu-item reveal starter"
+         onclick="openModal('imge/deshes/Bruschetta.jpeg','Bruschetta','Grilled bread with tomatoes & basil.','$7.50')">
+        <div class="img-box">
+            <img src="imge/deshes/Bruschetta.jpeg" alt="Bruschetta">
+        </div>
+        <h3>Bruschetta</h3>
+        <p>Grilled bread with tomatoes & basil.</p>
+        <span class="price">$7.50</span>
+    </div>
+
+    <div class="menu-item reveal starter"
+         onclick="openModal('imge/deshes/Garlic Shrimp.jpeg','Garlic Shrimp','Sautéed shrimp in garlic butter.','$9.00')">
+        <div class="img-box">
+            <img src="imge/deshes/Garlic Shrimp.jpeg" alt="Garlic Shrimp">
+        </div>
+        <h3>Garlic Shrimp</h3>
+        <p>Sautéed shrimp in garlic butter.</p>
+        <span class="price">$9.00</span>
+    </div>
+
+    <!-- MAIN -->
+    <div class="menu-item reveal main"
+         onclick="openModal('imge/deshes/Grilled Steak.jpeg','Grilled Steak','Served with roasted vegetables.','$22.90')">
+        <div class="img-box">
+            <img src="imge/deshes/Grilled Steak.jpeg" alt="Grilled Steak">
+        </div>
+        <h3>Grilled Steak</h3>
+        <p>Served with roasted vegetables.</p>
+        <span class="price">$22.90</span>
+    </div>
+
+    <div class="menu-item reveal main"
+         onclick="openModal('imge/deshes/-Chicken Alfredo.jpeg','Chicken Alfredo','Creamy pasta with grilled chicken.','$17.50')">
+        <div class="img-box">
+            <img src="imge/deshes/-Chicken Alfredo.jpeg" alt="Chicken Alfredo">
+        </div>
+        <h3>Chicken Alfredo</h3>
+        <p>Creamy pasta with grilled chicken.</p>
+        <span class="price">$17.50</span>
+    </div>
+
+    <!-- DESSERT -->
+    <div class="menu-item reveal dessert"
+         onclick="openModal('imge/deshes/Chocolate Lava Cake.jpeg','Chocolate Lava Cake','Warm chocolate cake with molten center.','$11.00')">
+        <div class="img-box">
+            <img src="imge/deshes/Chocolate Lava Cake.jpeg" alt="Chocolate Lava Cake">
+        </div>
+        <h3>Chocolate Lava Cake</h3>
+        <p>Warm chocolate cake with molten center.</p>
+        <span class="price">$11.00</span>
+    </div>
+
+    <div class="menu-item reveal dessert"
+         onclick="openModal('imge/deshes/Tiramisu.jpeg','Tiramisu','Classic Italian dessert with coffee flavor.','$10.50')">
+        <div class="img-box">
+            <img src="imge/deshes/Tiramisu.jpeg" alt="Tiramisu">
+        </div>
+        <h3>Tiramisu</h3>
+        <p>Classic Italian dessert with coffee flavor.</p>
+        <span class="price">$10.50</span>
+    </div>
+
+    <!-- DRINK -->
+    <div class="menu-item reveal drink"
+         onclick="openModal('imge/deshes/Fresh Lemonade.jpeg','Fresh Lemonade','Sweet and refreshing.','$4.00')">
+        <div class="img-box">
+            <img src="imge/deshes/Fresh Lemonade.jpeg" alt="Fresh Lemonade">
+        </div>
+        <h3>Fresh Lemonade</h3>
+        <p>Sweet and refreshing.</p>
+        <span class="price">$4.00</span>
+    </div>
+
+    <div class="menu-item reveal drink"
+         onclick="openModal('imge/deshes/Iced Coffee.jpeg','Iced Coffee','Served cold with milk & foam.','$5.00')">
+        <div class="img-box">
+            <img src="imge/deshes/Iced Coffee.jpeg" alt="Iced Coffee">
+        </div>
+        <h3>Iced Coffee</h3>
+        <p>Served cold with milk & foam.</p>
+        <span class="price">$5.00</span>
+    </div>
+
+</section>
+
+<!-- MODAL POPUP -->
+<div id="menuModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+        <img id="modalImg" alt="">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <h3 id="modalPrice"></h3>
+    </div>
+</div>
+
+<script src="js/menu.js"></script>
+</body>
+</html>
